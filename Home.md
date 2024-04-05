@@ -1,38 +1,60 @@
-# Documentazione dell'app Eventopia
+# Documentazione di Eventopia
 
 ## Introduzione
-Eventopia è un'applicazione sviluppata in Flutter che offre agli utenti un accesso intuitivo a una piattaforma di eventi. L'applicazione fornisce funzionalità di registrazione e accesso tramite API proprietarie, consentendo agli utenti di visualizzare una lista di eventi disponibili. Inoltre, Eventopia si impegna a migliorare l'esperienza dell'utente introducendo nuove funzionalità, inclusa la possibilità di aggiungere post, cercare post con criteri specifici, visualizzare le informazioni dell'utente loggato e approfondire le informazioni sugli eventi.
+Eventopia è un'applicazione sviluppata con Flutter che offre agli utenti la possibilità di esplorare e partecipare a eventi di loro interesse. L'applicazione consente agli utenti di creare un account o autenticarsi, visualizzare una lista dinamica di eventi, e visualizzare il proprio profilo. Inoltre, Eventopia fornisce varie funzionalità aggiuntive come la creazione di post, la ricerca di eventi per tag o titolo, la visualizzazione dei propri eventi creati, la prenotazione degli eventi, e molto altro ancora.
 
-## Funzionalità Principali
-### 1. Accesso e Registrazione
-Eventopia offre agli utenti un processo semplice e intuitivo per accedere o registrarsi all'applicazione.
-- *Pagina di Accesso*: Gli utenti possono inserire le proprie credenziali (nome utente e password) per accedere al loro account.
-- *Pagina di Registrazione*: Gli utenti possono creare un nuovo account fornendo le proprie informazioni personali, come nome, nome utente, password, e-mail e URL dell'immagine del profilo.
+## Funzionalità Implementate
 
-### 2. Visualizzazione degli Eventi
-Dopo aver effettuato l'accesso, gli utenti possono esplorare una varietà di eventi disponibili.
-- *Homepage*: Gli utenti possono sfogliare gli eventi disponibili, visualizzando dettagli come titolo, descrizione, data, immagine e numero di partecipanti.
+1. **Creazione o Autenticazione dell'Utente:** Gli utenti possono creare un nuovo account o autenticarsi utilizzando le proprie credenziali.
+   
+2. **Visualizzazione dei Eventi in una Lista Dinamica:** Gli eventi sono visualizzati in una lista dinamica che consente agli utenti di scorrere e visualizzare facilmente gli eventi disponibili.
 
-### 3. Funzionalità Aggiuntive (in arrivo)
-Eventopia si impegna a migliorare l'esperienza dell'utente introducendo nuove funzionalità:
-- *Aggiunta di Post*: Gli utenti potranno creare e pubblicare nuovi post relativi agli eventi o ad argomenti correlati.
-- *Ricerca di Post*: Gli utenti potranno cercare post specifici utilizzando un nome o un filtro per trovare rapidamente le informazioni desiderate.
-- *Visualizzazione delle Informazioni dell'Utente Loggato*: Gli utenti potranno accedere alle proprie informazioni di profilo per visualizzare e gestire i dettagli del proprio account.
-- *Approfondimento delle Informazioni sugli Eventi*: Gli utenti potranno visualizzare ulteriori dettagli sugli eventi, come dettagli dell'organizzatore, posizione e informazioni aggiuntive.
+3. **Visualizzazione dell'Utente Collegato:** L'utente corrente è identificato e visualizzato con informazioni di base come nome utente e immagine del profilo.
 
-## Struttura del Codice
-L'applicazione è organizzata in tre principali schermate e classi:
-1. *HomePage*: Mostra la lista degli eventi e offre funzionalità per visualizzare le informazioni dell'utente e cercare gli eventi.
-2. *LoginPage*: Gestisce la schermata di accesso e verifica le credenziali dell'utente.
-3. *RegisterPage*: Gestisce la schermata di registrazione e la creazione di nuovi account utente.
+## Funzionalità da Implementare
 
-## Dipendenze Esterne
-Eventopia fa uso di alcune dipendenze esterne:
-- *http*: Utilizzato per effettuare richieste HTTP per interagire con le API del backend.
-- *go_router*: Utilizzato per la gestione delle route all'interno dell'applicazione.
-- *Ccolors.dart*: File di utilità contenente costanti per i colori utilizzati nell'interfaccia utente.
-- *User.dart*: Classe che rappresenta un utente dell'applicazione.
-- *EventModel.dart*: Classe che rappresenta un modello di evento.
+1. **Creazione di Post da App:** Gli utenti potranno creare post direttamente dall'applicazione invece di utilizzare le richieste API.
 
-## Conclusioni
-Eventopia è un'applicazione mobile versatile che offre agli utenti un modo intuitivo per accedere e partecipare a eventi. Con funzionalità di registrazione e accesso sicure e un'interfaccia utente intuitiva, Eventopia offre un'esperienza piacevole e senza problemi per esplorare e partecipare agli eventi disponibili. Con l'implementazione delle nuove funzionalità pianificate, l'applicazione diventerà ancora più completa e utile per gli utenti desiderosi di interagire in modo dinamico e informativo con la piattaforma degli eventi.
+2. **Modifica o Eliminazione dei Post Creati:** Gli utenti avranno la possibilità di modificare o eliminare i propri post direttamente dall'applicazione.
+
+3. **Ricerca di Post per Tag, Titolo o Account del Creatore:** Gli utenti potranno effettuare ricerche avanzate di post utilizzando vari criteri come tag, titolo o nome dell'utente creatore.
+
+4. **Visualizzazione dei Eventi Creati dall'Utente Collegato:** Gli eventi creati dall'utente corrente saranno visualizzati in un'apposita sezione dell'applicazione.
+
+5. **Implementazione di una Card Dettagliata per Prenotazioni di Eventi:** Sarà aggiunta una schermata dettagliata per ciascun evento che consentirà agli utenti di prenotare l'evento e visualizzare gli altri partecipanti.
+
+6. **Applicazione di Filtri sui Eventi:** Gli utenti potranno filtrare gli eventi in base a criteri come data, categoria o luogo.
+
+7. **Ottimizzazione nelle Richieste di Eventi:** Le richieste di eventi verranno ottimizzate per ridurre il carico di dati e migliorare le prestazioni dell'applicazione.
+
+8. **Possibilità di Modificare l'Utente:** Gli utenti potranno modificare le proprie informazioni utente direttamente dall'applicazione.
+
+9. **Implementazione della Light Mode:** Sarà aggiunta la possibilità di utilizzare la modalità chiara nell'applicazione per una migliore esperienza utente in condizioni di luce intensa.
+
+## Connessione con API e Database
+Per la connessione con le API e il database, l'app Eventopia utilizza le seguenti tecnologie:
+
+- **API:** Le API sono state sviluppate utilizzando JavaScript con il framework Express. Esse forniscono l'accesso alle funzionalità dell'applicazione come la gestione degli utenti, la creazione degli eventi e la ricerca dei post.
+
+- **Database:** Il database utilizzato è PostgreSQL, un sistema di gestione di database relazionali. Il framework Prisma viene utilizzato per interfacciarsi con il database e gestire le operazioni di lettura e scrittura dei dati.
+
+## Utilizzo dell'App
+Per utilizzare Eventopia, segui questi passaggi:
+
+1. **Autenticazione o Creazione di un Account:** Avvia l'app e procedi con l'autenticazione se hai già un account oppure crea un nuovo account se sei un nuovo utente.
+
+2. **Esplora gli Eventi:** Una volta autenticato, potrai esplorare gli eventi disponibili nella lista dinamica visualizzata nella schermata principale.
+
+3. **Visualizza il Profilo Utente:** Tocca sull'immagine del profilo per visualizzare le informazioni del tuo profilo utente.
+
+4. **Crea un Post (da Implementare):** Se desideri condividere qualcosa con altri utenti, puoi creare un post direttamente dall'applicazione.
+
+5. **Ricerca Eventi (da Implementare):** Utilizza la barra di ricerca per cercare eventi specifici per tag, titolo o account del creatore.
+
+6. **Prenota un Evento (da Implementare):** Se trovi un evento che ti interessa, tocca per visualizzare i dettagli e prenotare il tuo posto.
+
+7. **Modifica il Profilo Utente (da Implementare):** Se desideri aggiornare le tue informazioni utente, accedi alla sezione del profilo e modifica le informazioni necessarie.
+
+8. **Modalità Chiara (da Implementare):** Se preferisci utilizzare la modalità chiara, accedi alle impostazioni dell'app e attiva la modalità chiara.
+
+Segui questi passaggi e goditi l'esperienza di Eventopia per scoprire, partecipare e condividere eventi con altri utenti!
