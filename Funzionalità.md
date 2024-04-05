@@ -1,1 +1,0 @@
-da scrivere cosa puo fare lapp e cosa si può fare 
